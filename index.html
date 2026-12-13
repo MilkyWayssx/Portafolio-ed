@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Eduardo Pérez · Desarrollador de Software</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="icon" type="image/x-icon" href="assets/img/iconos/icono.jpg">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@1,700;1,900&family=Lora:ital,wght@0,400;0,600;1,500&display=swap" rel="stylesheet">
+
+  <!-- Aplica el tema guardado antes de pintar la página (evita el parpadeo) -->
+  <script>
+    try {
+      var t = localStorage.getItem("tema");
+      if (!t) t = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      document.documentElement.dataset.theme = t;
+    } catch (e) {}
+  </script>
+
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<!-- SELECTOR DE IDIOMA Y TEMA -->
+<div class="selector-idioma">
+  <button type="button" data-idioma="es" aria-pressed="true">ES</button>
+  <button type="button" data-idioma="en" aria-pressed="false">EN</button>
+  <button type="button" data-idioma="fr" aria-pressed="false">FR</button>
+  <button type="button" id="boton-tema" class="boton-tema" aria-pressed="false"></button>
+</div>
+
+<!-- MENÚ DE NAVEGACIÓN -->
+<nav id="menu-principal" data-tono="cielo">
+  <button id="hamburguesa" type="button" aria-expanded="false" aria-controls="enlaces" aria-label="Menú">
+    <span></span>
+  </button>
+  <div class="enlaces" id="enlaces">
+    <a href="#inicio" class="activo" data-texto="n0"></a>
+    <a href="#sobre-mi" data-texto="n1"></a>
+    <a href="#proyectos" data-texto="n2"></a>
+    <a href="#certificaciones" data-texto="n3"></a>
+    <a href="#contacto" data-texto="n4"></a>
+  </div>
+</nav>
+
+<main>
+
+  <!-- ========== INICIO ========== -->
+  <section id="inicio" class="cielo" data-tono="cielo">
+    <img class="flotante" src="assets/img/iconos/burbuja.png" alt="">
+    <img class="flotante" src="assets/img/iconos/pescado.png" alt="">
+    <img class="flotante" src="assets/img/iconos/naranja.png" alt="">
+    <img class="flotante" src="assets/img/iconos/mouse.png" alt="">
+    <img class="flotante" src="assets/img/iconos/mono.png" alt="">
+    <img class="flotante" src="assets/img/iconos/mono2.png" alt="">
+    <img class="flotante" src="assets/img/iconos/pintura.png" alt="">
+    <img class="flotante" src="assets/img/iconos/pescado3.png" alt="">
+    <img class="flotante" src="assets/img/iconos/disco.png" alt="">
+    <img class="flotante" src="assets/img/iconos/windows.png" alt="">
+
+    <div>
+      <h1>EDUARDO<br>PÉREZ</h1>
+      <div class="cargo" data-texto="role"></div>
+    </div>
+
+    <a class="flecha-abajo" href="#sobre-mi" aria-label="Bajar">▼</a>
+  </section>
+
+  <!-- ========== SOBRE MÍ ========== -->
+  <section id="sobre-mi" class="cielo" data-tono="cielo">
+    <img class="flotante" src="assets/img/iconos/burbuja.png" alt="">
+    <img class="flotante" src="assets/img/iconos/burbujas.png" alt="">
+    <img class="flotante" src="assets/img/iconos/burbuja.png" alt="">
+    <img class="flotante" src="assets/img/iconos/burbuja.png" alt="">
+    <img class="flotante" src="assets/img/iconos/burbujas.png" alt="">
+    <img class="flotante" src="assets/img/iconos/burbuja.png" alt="">
+    <img class="flotante" src="assets/img/iconos/burbuja.png" alt="">
+    <img class="flotante" src="assets/img/iconos/burbuja.png" alt="">
+    <img class="flotante" src="assets/img/iconos/burbuja.png" alt="">
+    <img class="flotante" src="assets/img/iconos/burbuja.png" alt="">
+    <img class="flotante" src="assets/img/iconos/burbujas.png" alt="">
+    <img class="flotante" src="assets/img/iconos/burbuja.png" alt="">
+    <img class="flotante" src="assets/img/iconos/burbuja.png" alt="">
+
+    <!-- Ventana de perfil -->
+    <div class="contenedor ventana">
+      <div class="barra-titulo">
+        <img class="icono-ventana" src="assets/img/iconos/windows.png" alt="">
+        <span data-texto="n1"></span>
+        <span class="botones-ventana">
+            <span>–</span>
+            <span>□</span>
+            <span class="cerrar">✕</span>
+          </span>
+      </div>
+
+      <div class="barra-direccion">
+        <span class="boton-ir"></span>
+        <span class="url">http://www.eduardoperez.dev/perfil/sobre-mi</span>
+      </div>
+
+      <div class="tres-columnas">
+
+        <!-- Columna izquierda: perfil -->
+        <aside class="caja perfil">
+          <div class="foto-perfil espacio-imagen"></div>
+          <b>eduardo ☆</b>
+          <small>@eduardoperez</small>
+          <small data-texto="role"></small>
+          <ul class="lista-enlaces">
+            <li><a href="https://github.com/2025030454-svg" target="_blank" rel="noopener">☆ GitHub</a></li>
+            <li><a href="https://www.linkedin.com/in/eduardo-perez-045158449/" target="_blank" rel="noopener">☆ LinkedIn</a></li>
+            <li><a href="mailto:2025030454@upsin.edu.mx">☆ 2025030454@upsin.edu.mx</a></li>
+          </ul>
+        </aside>
+
+        <!-- Columna central: bienvenida y texto -->
+        <div>
+          <div class="caja">
+            <div class="titulo-caja" data-texto="welcome"></div>
+            <div class="banner espacio-imagen"></div>
+          </div>
+          <div class="caja">
+            <div class="titulo-caja centrado" data-texto="aboutT"></div>
+            <div class="texto">
+              <p data-texto="a1"></p>
+              <p data-texto="a2"></p>
+              <p data-texto="a3"></p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Columna derecha: carpetas, tecnologías, idiomas y juego -->
+        <aside>
+          <div class="caja carpetas">
+            <a href="assets/certificados/cv.pdf" download>
+              <img class="icono" src="assets/img/iconos/mono.png" alt="">
+              <span data-texto="f1"></span>
+            </a>
+            <a href="#proyectos">
+              <img class="icono" src="assets/img/iconos/mono2.png" alt="">
+              <span data-texto="f2"></span>
+            </a>
+            <a href="#certificaciones">
+              <img class="icono" src="assets/img/iconos/celular.png" alt="">
+              <span data-texto="f3"></span>
+            </a>
+          </div>
+
+          <div class="caja">
+            <div class="titulo-caja" data-texto="techT"></div>
+            <ul class="etiquetas">
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>Java</li>
+              <li>JavaScript</li>
+              <li>C++</li>
+              <li>Git</li>
+            </ul>
+          </div>
+
+          <div class="caja">
+            <div class="titulo-caja" data-texto="langT"></div>
+            <div class="texto sin-margen-superior">
+              <div data-texto="l1"></div>
+              <div data-texto="l2"></div>
+              <div data-texto="l3"></div>
+            </div>
+          </div>
+
+          <div class="juego">
+            <div class="juego-titulo">Internet Explorer - <span data-texto="game"></span></div>
+            <div class="zona-juego" id="zona-juego" tabindex="0" aria-label="Atrapa al pez">
+                <span class="marcador">
+                  <span data-texto="score"></span>: <b id="puntos">0</b>
+                </span>
+              <img id="pez" src="assets/img/iconos/pescado2.png" alt="">
+              <span class="pista" data-texto="hint"></span>
+            </div>
+          </div>
+        </aside>
+
+      </div>
+    </div>
+
+    <!-- Servicios -->
+    <div class="contenedor bloque-servicios">
+      <h2 class="titulo-amarillo" data-texto="svT"></h2>
+      <p class="subtitulo subtitulo-blanco" data-texto="svS"></p>
+
+      <div class="servicios">
+
+        <article class="servicio">
+          <div class="barra-titulo">
+            <img class="icono-ventana" src="assets/img/iconos/windows.png" alt="">
+            <span data-texto="s1t"></span>
+            <span class="botones-ventana">
+                <span>–</span>
+                <span>□</span>
+                <span class="cerrar">✕</span>
+              </span>
+          </div>
+          <div class="servicio-cuerpo">
+            <img class="icono" src="assets/img/iconos/mouse.png" alt="">
+            <h3 data-texto="s1t"></h3>
+            <ul>
+              <li data-texto="s11"></li>
+              <li data-texto="s12"></li>
+              <li data-texto="s13"></li>
+              <li data-texto="s14"></li>
+            </ul>
+            <a class="boton" href="#contacto">✉ <span data-texto="talk"></span></a>
+          </div>
+          <div class="barra-estado">
+              <span>
+                <span class="punto"></span>
+                <span data-texto="online"></span>
+              </span>
+            <span>Eduardo Pérez OS</span>
+          </div>
+        </article>
+
+        <article class="servicio">
+          <div class="barra-titulo">
+            <img class="icono-ventana" src="assets/img/iconos/windows.png" alt="">
+            <span data-texto="s2t"></span>
+            <span class="botones-ventana">
+                <span>–</span>
+                <span>□</span>
+                <span class="cerrar">✕</span>
+              </span>
+          </div>
+          <div class="servicio-cuerpo">
+            <img class="icono" src="assets/img/iconos/pintura.png" alt="">
+            <h3 data-texto="s2t"></h3>
+            <ul>
+              <li data-texto="s21"></li>
+              <li data-texto="s22"></li>
+              <li data-texto="s23"></li>
+              <li data-texto="s24"></li>
+            </ul>
+            <a class="boton" href="#contacto">✉ <span data-texto="talk"></span></a>
+          </div>
+          <div class="barra-estado">
+              <span>
+                <span class="punto"></span>
+                <span data-texto="online"></span>
+              </span>
+            <span>Eduardo Pérez OS</span>
+          </div>
+        </article>
+
+        <article class="servicio">
+          <div class="barra-titulo">
+            <img class="icono-ventana" src="assets/img/iconos/windows.png" alt="">
+            <span data-texto="s3t"></span>
+            <span class="botones-ventana">
+                <span>–</span>
+                <span>□</span>
+                <span class="cerrar">✕</span>
+              </span>
+          </div>
+          <div class="servicio-cuerpo">
+            <img class="icono" src="assets/img/iconos/celular.png" alt="">
+            <h3 data-texto="s3t"></h3>
+            <ul>
+              <li data-texto="s31"></li>
+              <li data-texto="s32"></li>
+              <li data-texto="s33"></li>
+              <li data-texto="s34"></li>
+            </ul>
+            <a class="boton" href="#contacto">✉ <span data-texto="talk"></span></a>
+          </div>
+          <div class="barra-estado">
+              <span>
+                <span class="punto"></span>
+                <span data-texto="online"></span>
+              </span>
+            <span>Eduardo Pérez OS</span>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PROYECTOS ========== -->
+  <section id="proyectos" class="papel" data-tono="papel">
+    <div class="contenedor">
+      <h2 data-texto="projT"></h2>
+      <p class="subtitulo" data-texto="projS"></p>
+      <div class="categoria" data-texto="cat1"></div>
+
+      <div class="cuadricula">
+
+        <article class="tarjeta">
+          <div class="tarjeta-titulo">
+            Machagos
+            <span class="botones-ventana">
+                <span>–</span>
+                <span>□</span>
+                <span class="cerrar">✕</span>
+              </span>
+          </div>
+
+          <div class="espacio-imagen machagos" aria-label="Captura de Machagos"></div>
+          <div class="tarjeta-texto">
+            <p data-texto="p1"></p>
+            <ul class="etiquetas">
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>JavaScript</li>
+            </ul>
+          </div>
+          <div class="tarjeta-pie">
+            <span data-texto="viewer"></span>
+            <a href="https://machagos.netlify.app/" target="_blank" rel="noopener" data-texto="open"></a>
+          </div>
+        </article>
+
+        <article class="tarjeta">
+          <div class="tarjeta-titulo">
+            Fixteca
+            <span class="botones-ventana">
+                <span>–</span>
+                <span>□</span>
+                <span class="cerrar">✕</span>
+              </span>
+          </div>
+
+          <div class="espacio-imagen fixteca" aria-label="Captura de Fixteca"></div>
+          <div class="tarjeta-texto">
+            <p data-texto="p2"></p>
+            <ul class="etiquetas">
+              <li>Angular</li>
+              <li>Tailwind CSS</li>
+              <li>JavaScript</li>
+              <li>Node.js</li>
+            </ul>
+          </div>
+          <div class="tarjeta-pie">
+            <span data-texto="viewer"></span>
+            <a href="https://fixteca.netlify.app/" target="_blank" rel="noopener" data-texto="open"></a>
+          </div>
+        </article>
+
+        <article class="tarjeta">
+          <div class="tarjeta-titulo">
+            Salón de Belleza Nicol
+            <span class="botones-ventana">
+                <span>–</span>
+                <span>□</span>
+                <span class="cerrar">✕</span>
+              </span>
+          </div>
+
+          <div class="espacio-imagen salon" aria-label="Captura del Salón de Belleza Nicol"></div>
+          <div class="tarjeta-texto">
+            <p data-texto="p3"></p>
+            <ul class="etiquetas">
+              <li>HTML</li>
+              <li>CSS</li>
+            </ul>
+          </div>
+          <div class="tarjeta-pie">
+            <span data-texto="viewer"></span>
+            <a href="https://animated-bienenstitch-b222e8.netlify.app/" target="_blank" rel="noopener" data-texto="open"></a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CERTIFICACIONES ========== -->
+  <section id="certificaciones" class="papel" data-tono="papel">
+    <div class="contenedor">
+      <h2 data-texto="certT"></h2>
+      <p class="subtitulo" data-texto="certS"></p>
+
+      <div class="cuadricula cuadricula-certificados">
+
+        <article class="tarjeta">
+          <div class="tarjeta-titulo">
+            C Essentials 1
+            <span class="botones-ventana">
+                <span>–</span>
+                <span>□</span>
+                <span class="cerrar">✕</span>
+              </span>
+          </div>
+          <object class="vista-pdf" data="assets/certificados/C_Essentials_1_cisco.pdf#toolbar=0&amp;navpanes=0" type="application/pdf" aria-label="Certificado C Essentials 1">
+            <a href="assets/certificados/C_Essentials_1_cisco.pdf" target="_blank" rel="noopener" data-texto="seecert"></a>
+          </object>
+          <div class="tarjeta-texto">
+            <p data-texto="c1"></p>
+          </div>
+          <div class="tarjeta-pie">
+            <span data-texto="pdf"></span>
+            <a href="assets/certificados/C_Essentials_1_cisco.pdf" target="_blank" rel="noopener" data-texto="seecert"></a>
+          </div>
+        </article>
+
+        <article class="tarjeta">
+          <div class="tarjeta-titulo">
+            CCNA: Introduction to Networks
+            <span class="botones-ventana">
+                <span>–</span>
+                <span>□</span>
+                <span class="cerrar">✕</span>
+              </span>
+          </div>
+          <object class="vista-pdf" data="assets/certificados/CCNA1.pdf#toolbar=0&amp;navpanes=0" type="application/pdf" aria-label="Certificado CCNA: Introduction to Networks">
+            <a href="assets/certificados/CCNA1.pdf" target="_blank" rel="noopener" data-texto="seecert"></a>
+          </object>
+          <div class="tarjeta-texto">
+            <p data-texto="c2"></p>
+          </div>
+          <div class="tarjeta-pie">
+            <span data-texto="pdf"></span>
+            <a href="assets/certificados/CCNA1.pdf" target="_blank" rel="noopener" data-texto="seecert"></a>
+          </div>
+        </article>
+
+        <article class="tarjeta">
+          <div class="tarjeta-titulo">
+            CCNA: Switching, Routing and Wireless Essentials
+            <span class="botones-ventana">
+                <span>–</span>
+                <span>□</span>
+                <span class="cerrar">✕</span>
+              </span>
+          </div>
+          <object class="vista-pdf" data="assets/certificados/CCNA2.pdf#toolbar=0&amp;navpanes=0" type="application/pdf" aria-label="Certificado CCNA: Switching, Routing and Wireless Essentials">
+            <a href="assets/certificados/CCNA2.pdf" target="_blank" rel="noopener" data-texto="seecert"></a>
+          </object>
+          <div class="tarjeta-texto">
+            <p data-texto="c3"></p>
+          </div>
+          <div class="tarjeta-pie">
+            <span data-texto="pdf"></span>
+            <a href="assets/certificados/CCNA2.pdf" target="_blank" rel="noopener" data-texto="seecert"></a>
+          </div>
+        </article>
+
+        <article class="tarjeta">
+          <div class="tarjeta-titulo">
+            Excel – Curso Microsoft
+            <span class="botones-ventana">
+                <span>–</span>
+                <span>□</span>
+                <span class="cerrar">✕</span>
+              </span>
+          </div>
+          <object class="vista-pdf" data="assets/certificados/Excel_Curso_Microsoft.pdf#toolbar=0&amp;navpanes=0" type="application/pdf" aria-label="Certificado Excel – Curso Microsoft">
+            <a href="assets/certificados/Excel_Curso_Microsoft.pdf" target="_blank" rel="noopener" data-texto="seecert"></a>
+          </object>
+          <div class="tarjeta-texto">
+            <p data-texto="c4"></p>
+          </div>
+          <div class="tarjeta-pie">
+            <span data-texto="pdf"></span>
+            <a href="assets/certificados/Excel_Curso_Microsoft.pdf" target="_blank" rel="noopener" data-texto="seecert"></a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACTO ========== -->
+  <section id="contacto" class="papel" data-tono="papel">
+    <div class="contenedor">
+      <h2 data-texto="contT"></h2>
+      <p class="subtitulo" data-texto="contS"></p>
+
+      <div class="mensajero">
+        <div class="barra-titulo">
+          <img class="icono-ventana" src="assets/img/iconos/windows.png" alt="">
+          Eduardo Pérez - <span data-texto="conv"></span>
+          <span class="botones-ventana">
+              <span>–</span>
+              <span>□</span>
+              <span class="cerrar">✕</span>
+            </span>
+        </div>
+
+        <div class="chat">
+          <small data-texto="signed"></small>
+          <div class="fila">
+            <div class="espacio-imagen" aria-label="Avatar"></div>
+            <div class="globo">
+              <b data-texto="says"></b>
+              <span data-texto="chat"></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="envio">
+          <textarea id="mensaje" aria-label="Mensaje"></textarea>
+          <button class="boton" id="boton-correo" type="button" data-texto="send"></button>
+        </div>
+
+        <div class="ultimo">
+          <span data-texto="last"></span>
+          <span id="hora-chat"></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- BARRA DE TAREAS -->
+<div class="barra-tareas">
+  <a class="yo" href="#inicio">
+    <img class="icono" src="assets/img/iconos/mono2.png" alt="">
+    <span>
+        Eduardo Pérez
+        <small data-texto="role"></small>
+      </span>
+  </a>
+  <div class="redes">
+    <a href="https://www.linkedin.com/in/eduardo-perez-045158449/" target="_blank" rel="noopener">LinkedIn</a>
+    <a href="https://github.com/2025030454-svg" target="_blank" rel="noopener">GitHub</a>
+    <a href="mailto:2025030454@upsin.edu.mx">Email</a>
+  </div>
+  <div class="reloj">
+    <small>Portfolio OS © 2026</small>
+    <div id="hora-barra"></div>
+  </div>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
