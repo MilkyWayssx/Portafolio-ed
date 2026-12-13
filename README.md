@@ -1,4 +1,4 @@
-# Portafolio Web · Eduardo Pérez (`Portfolio OS`)
+# Portafolio Web · Eduardo Pérez
 
 Portafolio personal desarrollado con **HTML, CSS y JavaScript puro**, inspirado en la estética retro de escritorio / sistema operativo (*Eduardo Pérez OS*) con elementos visuales tipo cielo, ventanas clásicas, barra de tareas inferior y mensajero interactivo.
 
@@ -33,51 +33,7 @@ Portafolio personal desarrollado con **HTML, CSS y JavaScript puro**, inspirado 
    - *Excel – Curso Microsoft*
 5. **Contacto (`#contacto`)**: Ventana de conversación con área de texto y envío por correo electrónico.
 
----
 
-## Estructura del proyecto
-
-```text
-portafolio/
-├── index.html                  # Estructura principal y secciones del portafolio
-├── css/
-│   └── styles.css              # Estilos generales, ventanas, barra de tareas, responsive y modo oscuro
-├── js/
-│   └── main.js                 # Traducciones (ES/EN/FR), tema, navegación, reloj, juego y mailto
-└── assets/
-    ├── certificados/           # CV y certificados en formato PDF
-    │   ├── C_Essentials_1_cisco.pdf
-    │   ├── CCNA1.pdf
-    │   ├── CCNA2.pdf
-    │   ├── Excel_Curso_Microsoft.pdf
-    │   └── cv.pdf
-    └── img/                    # Capturas de proyectos, fotografía de perfil e iconos
-        ├── Fixteca.png
-        ├── Machagos.png
-        ├── Salon.png
-        ├── fotocv.jpg
-        └── iconos/
-```
-
----
-
-## Cómo ejecutarlo en local
-
-Este proyecto no requiere compilación ni instalación de dependencias (`npm` / `node_modules`).
-
-1. Clona el repositorio:
-   ```bash
-   git clone https://github.com/MilkyWayssx/Portafolio-ed.git
-   cd Portafolio-ed
-   ```
-
-2. Ábrelo usando un servidor local (recomendado para que los visores PDF y recursos locales carguen correctamente):
-   ```bash
-   python3 -m http.server 8080
-   ```
-   Después abre `http://localhost:8080` en tu navegador (también puedes usar la extensión *Live Server* de VS Code o la vista previa de WebStorm).
-
----
 
 ## Autor y contacto
 
